@@ -2,7 +2,7 @@
 
 **An agent that reads Qloo's taste data on the people who like a business and turns it into this week's marketing moves: partners to pitch (with drafted outreach), podcasts to sponsor, a playlist, content ideas, and — for venues — neighbours to team up with.**
 
-Live demo: **https://overlap.hun-is.com** · MCP endpoint for other agents: `https://overlap.hun-is.com/mcp`
+The hosted demo (overlap.hun-is.com) was retired in December 2026, after the hackathon closed. The code runs locally: see **Run it** below; the MCP endpoint is `POST /mcp` on your own instance.
 
 A bakery owner, a DTC brand or a creator types their name. About 30 seconds later they get a plan in which every partner, podcast, artist and reference is a real Qloo result about *their* audience — and, one tab over, what the same model says when it has no data. On the example runs the two lists barely meet: for Katz's Delicatessen the model alone guesses Frank Sinatra, Billy Joel and *The Godfather*; Qloo's audience data says Floating Points, Nicolas Jaar and dating podcasts. That gap is the product.
 
@@ -62,7 +62,9 @@ Docker: `docker build -t overlap . && docker run --read-only --tmpfs /tmp --cap-
 - `audience_affinities(seed_ids[1–3], type, location?, take?)` → what the audience also loves, with explainability for 2+ seeds
 - `audience_action_plan(name, type, city?, brief?)` → the full agent: plan, safety summary, guess-vs-data overlap
 
-## The public demo
+## The public demo (retired December 2026)
+
+How the hosted demo ran while it was up:
 
 - Live runs are capped per visitor and per day, and stop before the Qloo quota runs low; the five example runs are saved results and always work.
 - Strict CSP, all data rendered with `textContent`, no cookies, no analytics. Briefs are sent to Gemini and Qloo for the run and not stored.
